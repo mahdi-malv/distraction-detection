@@ -1,0 +1,10 @@
+.venv/
+.env/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# for now not pushing videos
+*.mp4
